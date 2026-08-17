@@ -6,3 +6,4 @@
 - `2026-08-17 16:17:22 +0530` — simplify config handling
 - `2026-08-17 16:35:59 +0530` — fix edge case
 - `2026-08-17 16:42:53 +0530` — minor cleanup
+- `2026-08-17 17:48:15 +0530` — simplify config handling
