@@ -5,3 +5,4 @@
 - `2026-08-17 15:47:52 +0530` — verify wacc 6.3% sensitivity table
 - `2026-08-17 16:17:22 +0530` — simplify config handling
 - `2026-08-17 16:35:59 +0530` — fix edge case
+- `2026-08-17 16:42:53 +0530` — minor cleanup
